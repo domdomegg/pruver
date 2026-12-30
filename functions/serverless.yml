@@ -2,7 +2,7 @@ service: pruver
 
 provider:
   name: aws
-  runtime: nodejs24.x
+  runtime: nodejs26.x
   stage: prod
   region: eu-west-1
   environment:
